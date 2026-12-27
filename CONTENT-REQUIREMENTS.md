@@ -6,7 +6,6 @@
 - Supply dated company history and milestones if desired.
 - Supply approved project titles, sectors, locations, scope, outcomes and licensed photographs. The portfolio is empty until records are provided.
 - Supply current HSE policy documents and any verified certifications, memberships, partnerships and permission to display client logos. None are claimed.
-- Review and approve privacy and terms pages, including data retention and applicable legal requirements.
 - Provide approved social links if available. No social accounts are linked currently.
 - Configure and verify Resend sender, recipient and API key. Test delivery in the deployment environment.
 - Confirm image rights and replace illustrative stock imagery with approved company photography where available.

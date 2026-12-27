@@ -5,7 +5,7 @@ import { ArrowUpRight, UserRound } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { ceo } from '@/data/leadership';
 
-export function CeoDesk() {
+export function CeoDesk({aboutPage=false}:{aboutPage?:boolean}) {
  const reduced=useReducedMotion();
  return <section id="ceos-desk" className="ceo-prestige">
   <div className="container prestige-inner">
@@ -25,7 +25,7 @@ export function CeoDesk() {
      <div className="prestige-text">{ceo.message.map(p=><p key={p}>{p}</p>)}</div>
      <div className="prestige-signature"><span className="signature-rule"/><strong>{ceo.name}</strong><span>{ceo.role}</span></div>
      {!ceo.approved && <span className="prestige-draft">Draft message · Pending approval</span>}
-     <Link className="prestige-link" href="/about">Discover Arks Energy <ArrowUpRight size={17}/></Link>
+     <Link className="prestige-link" href={aboutPage?"/contact":"/about"}>{aboutPage?"Contact our team":"Discover Arks Energy"} <ArrowUpRight size={17}/></Link>
     </div>
    </motion.div>
   </div>

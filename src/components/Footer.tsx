@@ -11,6 +11,6 @@ export function Footer() {
       <div><h3>Capabilities</h3>{services.map(s => <Link key={s.slug} href={'/services/'+s.slug}>{s.title}</Link>)}</div>
       <div><h3>Get in touch</h3><p className="contact-line"><MapPin size={17}/>{company.address}</p><a className="contact-line" href={'mailto:'+company.email}><Mail size={17}/>{company.email}</a><a className="contact-line" href="tel:+2348026669955"><Phone size={17}/>{company.phone}</a><Link href="/request-a-quote" className="footer-cta">Request a Quote <ArrowUpRight size={15}/></Link></div>
     </div>
-    <div className="footer-bottom"><span>© {new Date().getFullYear()} Arks Energy Limited</span><div><Link href="/privacy">Privacy Policy</Link><Link href="/terms">Terms and Conditions</Link></div></div>
+    <div className="footer-bottom"><span>© {new Date().getFullYear()} Arks Energy Limited</span></div>
   </div></footer>;
 }

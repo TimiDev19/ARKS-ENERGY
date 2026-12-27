@@ -9,6 +9,7 @@ import { CeoDesk } from '@/components/CeoDesk';
 import { HeroBackdrop } from '@/components/HeroBackdrop';
 import { HeroMotion } from '@/components/HeroMotion';
 import { CompanyExplorer } from '@/components/CompanyExplorer';
+import { services } from '@/data/services';
 import { company } from '@/data/company';
 import { siteUrl, pageMetadata } from '@/lib/seo';
 export const metadata = pageMetadata('Energy & Engineering Services','Explore petroleum supply, solar power, logistics and engineering support from Arks Energy Limited.','/');
@@ -29,9 +30,7 @@ export default function Home() {
         <div className="glass-top"><span className="live-dot"/> CAPABILITIES</div>
         <div className="glass-title">Energy in focus</div>
         <div className="glass-links">
-          <Link href="/services/oil-and-gas">Oil & Gas <ArrowUpRight size={15}/></Link>
-          <Link href="/services/renewable-energy">Renewable Energy <ArrowUpRight size={15}/></Link>
-          <Link href="/services/transportation-logistics">Logistics <ArrowUpRight size={15}/></Link>
+          {services.map(service=><Link key={service.slug} href={'/services/'+service.slug}>{service.title} <ArrowUpRight size={15}/></Link>)}
         </div>
       </div>
       <div className="container hero-bottom"><a href="#about"><ArrowDown size={16}/> Scroll to explore</a></div>

@@ -14,7 +14,7 @@ const perspectives = [
  {label:'Our values', icon:ShieldCheck, title:'Responsibility in every engagement.', text:'Safety, quality of service, technical development and clear communication guide how we approach our work with customers and colleagues.', detail:'Safety · Quality · Service', image:'/images/logistics.jpg', alt:'Freight vehicle on a road'},
 ] as const;
 
-export function CompanyExplorer({showHeading=true}:{showHeading?:boolean}) {
+export function CompanyExplorer({showHeading=true,aboutPage=false}:{showHeading?:boolean;aboutPage?:boolean}) {
  const [active,setActive]=useState(0);
  const buttons=useRef<(HTMLButtonElement|null)[]>([]);
  const reduced=useReducedMotion();
@@ -55,7 +55,7 @@ export function CompanyExplorer({showHeading=true}:{showHeading?:boolean}) {
      initial={{opacity:0,y:reduced?0:12}} animate={{opacity:1,y:0}}
      exit={{opacity:0,y:reduced?0:-6}} transition={{duration:reduced?0:.2}}>
     <span className="explorer-kicker">{item.detail}</span><h3>{item.title}</h3><p>{item.text}</p>
-    <Link className="text-link" href={showHeading?"/about":"/services"}>{showHeading?"Explore our company profile":"Explore our services"} <ArrowRight size={17}/></Link>
+    <Link className="text-link" href={aboutPage?"/services":"/about"}>{aboutPage?"Explore our services":"Explore our company profile"} <ArrowRight size={17}/></Link>
   </motion.div>
  </AnimatePresence>
  </motion.div>
