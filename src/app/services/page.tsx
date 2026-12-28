@@ -9,7 +9,7 @@ export const metadata = pageMetadata('Services','Explore petroleum supply, renew
 export default function Services() {
  return <>
   <section className="services-hero">
-   <Image src="/images/industrial.jpg" alt="" fill priority sizes="100vw"/>
+   <Image src="/images/arks-storage-tankers.webp" alt="" fill priority sizes="100vw"/>
    <div className="services-hero-shade"/>
    <div className="container services-hero-content"><HeroMotion>
     <div className="services-hero-kicker"><span/> Our capabilities</div>

@@ -14,3 +14,11 @@ Temporary illustrative photographs are downloaded from Unsplash image URLs. They
 Source site for corporate information: https://www.arksenergy.com/ and its About Us, Solar Power & Renewable Energy, Transportation Systems and Our HSE pages.
 
 - `environment.jpg` — https://images.unsplash.com/photo-1441974231531-c6227db76b6e (temporary illustrative forest photograph)
+
+## Client-supplied imagery
+
+- `arks-storage-tankers.webp` — supplied as AEL F 1.webp
+- `arks-fuel-vehicles.webp` — supplied as AEL FINAL F1150.webp
+- `arks-tanker-fleet.webp` — supplied as AEL FINAL GATE.webp
+
+These images are used in the homepage hero and relevant service and company sections.

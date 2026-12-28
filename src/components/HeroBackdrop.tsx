@@ -5,9 +5,10 @@ import { ChevronLeft, ChevronRight, Pause, Play } from 'lucide-react';
 import { useReducedMotion } from 'framer-motion';
 
 const scenes = [
-  {src:'/images/industrial.jpg', label:'Industrial energy'},
+  {src:'/images/arks-storage-tankers.webp', label:'Storage and supply'},
+  {src:'/images/arks-fuel-vehicles.webp', label:'Fuel delivery vehicles'},
   {src:'/images/solar.jpg', label:'Solar power'},
-  {src:'/images/logistics.jpg', label:'Transportation'},
+  {src:'/images/arks-tanker-fleet.webp', label:'Tanker fleet'},
 ];
 
 export function HeroBackdrop() {

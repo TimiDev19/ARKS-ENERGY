@@ -8,10 +8,10 @@ import { company } from '@/data/company';
 import { Eyebrow } from '@/components/Shared';
 
 const perspectives = [
- {label:'Who we are', icon:Layers, title:'An energy company with a practical focus.', text:'Arks Energy Limited brings together petroleum supply, power solutions, transport and telecommunications engineering support for businesses in Nigeria.', detail:'Lagos, Nigeria · '+company.registration, image:'/images/industrial.jpg', alt:'Industrial energy infrastructure'},
+ {label:'Who we are', icon:Layers, title:'An energy company with a practical focus.', text:'Arks Energy Limited brings together petroleum supply, power solutions, transport and telecommunications engineering support for businesses in Nigeria.', detail:'Lagos, Nigeria · '+company.registration, image:'/images/arks-storage-tankers.webp', alt:'Arks Energy storage tank and branded tankers'},
  {label:'Our ambition', icon:Compass, title:'A considered view of the future.', text:'Our ambition is to grow as a dependable provider of energy equipment and services, while paying attention to quality, delivery and environmental responsibility.', detail:'Energy and engineering development', image:'/images/solar.jpg', alt:'Solar panels in sunlight'},
  {label:'Our mission', icon:Target, title:'Supporting the needs of business.', text:'We aim to help customers define their energy requirements, coordinate supply and support the installation and maintenance of relevant equipment.', detail:'Customer-focused service delivery', image:'/images/engineering.jpg', alt:'Engineering team at an industrial construction site'},
- {label:'Our values', icon:ShieldCheck, title:'Responsibility in every engagement.', text:'Safety, quality of service, technical development and clear communication guide how we approach our work with customers and colleagues.', detail:'Safety · Quality · Service', image:'/images/logistics.jpg', alt:'Freight vehicle on a road'},
+ {label:'Our values', icon:ShieldCheck, title:'Responsibility in every engagement.', text:'Safety, quality of service, technical development and clear communication guide how we approach our work with customers and colleagues.', detail:'Safety · Quality · Service', image:'/images/arks-fuel-vehicles.webp', alt:'Arks Energy branded fuel delivery vehicles at the facility'},
 ] as const;
 
 export function CompanyExplorer({showHeading=true,aboutPage=false}:{showHeading?:boolean;aboutPage?:boolean}) {

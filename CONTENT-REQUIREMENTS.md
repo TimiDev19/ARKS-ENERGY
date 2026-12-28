@@ -11,4 +11,4 @@
 - Confirm image rights and replace illustrative stock imagery with approved company photography where available.
 
 ## CEO’s Desk
-Confirm the CEO’s preferred name and title, provide an approved portrait, and approve or replace the draft message in `src/data/leadership.ts`. Set `portrait` to the local image path and `approved` to true after review. The official homepage lists Mr. Ayodele Ige as Managing Director. No verified portrait was available for this implementation.
+The client supplied the CEO portrait. Confirm the preferred name and title and approve or replace the draft message in `src/data/leadership.ts`. Set `approved` to true after review. The official homepage lists Mr. Ayodele Ige as Managing Director. No verified portrait was available for this implementation.

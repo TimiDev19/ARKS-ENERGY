@@ -7,7 +7,7 @@ import { AnimatePresence, motion, useInView, useReducedMotion } from 'framer-mot
 const commitments = [
  {title:'Safety first', icon:ShieldCheck, text:'We place health, safety and environmental responsibility at the centre of our work. We encourage hazard awareness and clear reporting throughout delivery.', image:'/images/engineering.jpg', alt:'Site personnel wearing protective equipment'},
  {title:'Technical care', icon:Wrench, text:'We aim to match equipment and service support to each assignment, from understanding site requirements to discussing installation and maintenance needs.', image:'/images/solar.jpg', alt:'Solar photovoltaic panels'},
- {title:'Service focus', icon:Handshake, text:'We value clear communication, practical planning and dependable delivery. Understanding the customer’s requirements is the starting point for each engagement.', image:'/images/logistics.jpg', alt:'Freight vehicle travelling on a road'},
+ {title:'Service focus', icon:Handshake, text:'We value clear communication, practical planning and dependable delivery. Understanding the customer’s requirements is the starting point for each engagement.', image:'/images/arks-fuel-vehicles.webp', alt:'Arks Energy branded fuel delivery vehicles at the facility'},
 ] as const;
 
 export function ApproachShowcase() {

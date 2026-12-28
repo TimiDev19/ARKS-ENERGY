@@ -10,7 +10,7 @@ export default async function Quote({searchParams}:{searchParams:Promise<{servic
  const {service}=await searchParams;
  return <>
   <section className="quote-hero">
-   <Image src="/images/logistics.jpg" alt="" fill priority sizes="100vw"/>
+   <Image src="/images/arks-fuel-vehicles.webp" alt="" fill priority sizes="100vw"/>
    <div className="quote-hero-shade"/>
    <div className="container quote-hero-content"><HeroMotion>
     <div className="services-hero-kicker"><span/> Business enquiries</div>
