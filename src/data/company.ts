@@ -6,11 +6,11 @@ export const company = {
   registration: 'RC 1027702',
 };
 export const navigation = [
-  ['Home', '/'], ['About Us', '/about'], ['Services', '/services'],
+  ['Home', '/'], ['About Us', '/about'], ['Services', '/services'], ['Fuel Delivery', '/#fuel-delivery'],
   ['Projects', '/projects'], ['HSE & Sustainability', '/hse-sustainability'], ['Contact', '/contact'],
 ] as const;
 
 export const homeSections = [
-  ['Home', 'home'], ['About Us', 'about'], ['Services', 'services'],
+  ['Home', 'home'], ['About Us', 'about'], ['Services', 'services'], ['Fuel Delivery', 'fuel-delivery'],
   ['Projects', 'projects'], ['HSE & Sustainability', 'hse'], ['Contact', 'contact'],
 ] as const;

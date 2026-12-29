@@ -1,25 +1,11 @@
 'use client';
 import Image from 'next/image';
-import { useRef } from 'react';
-import { motion, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion';
+import { motion, useReducedMotion } from 'framer-motion';
 import { dieselClients } from '@/data/clients';
 
 function ClientCard({client,index}:{client:typeof dieselClients[number];index:number}) {
  const reduced=useReducedMotion();
- const card=useRef<HTMLDivElement>(null);
- const x=useMotionValue(0);
- const y=useMotionValue(0);
- const rotateX=useSpring(useTransform(y,[-1,1],[7,-1]),{stiffness:220,damping:24});
- const rotateY=useSpring(useTransform(x,[-1,1],index%2===0?[-8,0]:[0,8]),{stiffness:220,damping:24});
- function move(e:React.PointerEvent<HTMLDivElement>){
-  if(reduced || e.pointerType!=='mouse' || !card.current)return;
-  const rect=card.current.getBoundingClientRect();
-  x.set(((e.clientX-rect.left)/rect.width-.5)*2);
-  y.set(((e.clientY-rect.top)/rect.height-.5)*2);
- }
- function reset(){x.set(0);y.set(0);}
- return <motion.div ref={card} className="client-logo-card" onPointerMove={move} onPointerLeave={reset}
-  style={reduced?undefined:{rotateX,rotateY,transformPerspective:1000}}
+ return <motion.div className="client-logo-card"
   variants={{rest:{opacity:.55,y:28,scale:.97},shown:{opacity:1,y:0,scale:1}}}
   transition={{duration:reduced?0:.75,ease:[.22,1,.36,1]}}
   whileHover={reduced?undefined:{y:-6}}>
