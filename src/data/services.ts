@@ -2,7 +2,7 @@ export const services = [
   {
     slug: 'oil-and-gas', title: 'Oil & Gas', image: '/images/arks-storage-tankers.webp',
     alt: 'Arks Energy storage tank and branded tankers at the facility', short: 'Petroleum product supply and distribution for business operations.',
-    overview: 'Arks Energy provides petroleum product supply and distribution services, including diesel, petrol, kerosene and LPG.',
+    overview: 'Arks Energy provides petroleum product supply and distribution services, including diesel, petrol, kerosene and LPG, and facilitates upstream oil and gas investment opportunities.',
     capabilities: ['Petroleum product supply', 'Bulk delivery coordination', 'Storage and distribution support'],
     applications: 'Fuel supply for commercial operations, industrial users and distribution businesses.',
     approach: 'Discuss product requirements, quantities and delivery locations so the supply scope can be agreed before scheduling.',

@@ -22,3 +22,12 @@ Source site for corporate information: https://www.arksenergy.com/ and its About
 - `arks-tanker-fleet.webp` — supplied as AEL FINAL GATE.webp
 
 These images are used in the homepage hero and relevant service and company sections.
+
+## Client logos
+
+- `client-airtel.jpg` — https://www.arksenergy.com/wp-content/uploads/2024/05/airtel-logo.jpg
+- `client-ericsson.jpg` — https://www.arksenergy.com/wp-content/uploads/2024/05/Ericsson-logo.jpg
+- `client-rcc.jpg` — https://www.arksenergy.com/wp-content/uploads/2024/05/RCC-logo.jpg
+- `client-lagos-judiciary.png` — https://www.lagosjudiciary.gov.ng/logojudiciary.png
+
+Confirm applicable logo-use permissions with the client before publication.

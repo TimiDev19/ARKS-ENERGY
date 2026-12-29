@@ -3,6 +3,8 @@ import { ArrowDown, ArrowRight, ArrowUpRight } from 'lucide-react';
 import { Action, Eyebrow, ServiceCards } from '@/components/Shared';
 import { ContactShowcase } from '@/components/ContactShowcase';
 import { HseExplorer } from '@/components/HseExplorer';
+import { UpstreamInvestment } from '@/components/UpstreamInvestment';
+import { DieselClients } from '@/components/DieselClients';
 import { PortfolioShowcase } from '@/components/PortfolioShowcase';
 import { ApproachShowcase } from '@/components/ApproachShowcase';
 import { CeoDesk } from '@/components/CeoDesk';
@@ -38,8 +40,10 @@ export default function Home() {
     <section id="about" className="section intro"><div className="container"><CompanyExplorer/></div></section>
     <CeoDesk/>
     <section id="services" className="section muted"><div className="container"><div className="section-heading"><div><Eyebrow>Our capabilities</Eyebrow><h2>Our business areas.</h2></div><Link className="text-link" href="/services">View all services <ArrowRight size={18}/></Link></div><ServiceCards/></div></section>
+    <UpstreamInvestment home/>
     <ApproachShowcase/>
     <section id="projects" className="section portfolio-section"><div className="container"><PortfolioShowcase/></div></section>
+    <DieselClients/>
     <HseExplorer home/>
     <ContactShowcase/>
   </>;

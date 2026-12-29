@@ -5,6 +5,8 @@ import { ArrowLeft, ArrowRight, ArrowUpRight, Compass, Layers } from 'lucide-rea
 import { services } from '@/data/services';
 import { ClosingCTA } from '@/components/Shared';
 import { HeroMotion } from '@/components/HeroMotion';
+import { UpstreamInvestment } from '@/components/UpstreamInvestment';
+import { DieselClients } from '@/components/DieselClients';
 import { ServiceCapabilities } from '@/components/ServiceCapabilities';
 import { pageMetadata } from '@/lib/seo';
 
@@ -47,6 +49,7 @@ export default async function Service({params}:Props) {
     <ServiceCapabilities slug={slug} items={s.capabilities}/>
    </div></section>
   </div>
+  {slug==='oil-and-gas' && <><UpstreamInvestment/><DieselClients/></>}
   <section className="section service-context-section"><div className="container service-context-grid">
    <article><span className="service-context-icon"><Layers size={23}/></span><div className="directory-label">Applications</div><h2>Where it fits.</h2><p>{s.applications}</p></article>
    <article><span className="service-context-icon"><Compass size={23}/></span><div className="directory-label">Delivery approach</div><h2>Planning the scope.</h2><p>{s.approach}</p></article>
