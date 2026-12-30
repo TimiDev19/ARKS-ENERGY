@@ -1,12 +1,10 @@
-// Portrait supplied by the client. Approve the message before publication.
-// The official company homepage lists this name and role.
 export const ceo = {
   name: 'Mr. Ayodele Ige',
   role: 'Managing Director',
-  portrait: '/images/ceo-ayodele-ige.png' as string | null,
   message: [
-    'Our ambition is to support the businesses that depend on reliable energy. That means listening carefully to our customers, planning responsibly and giving our people the tools to deliver quality service.',
-    'As we continue to develop our capabilities in petroleum supply, power and engineering, safety and respect for the environment remain central to the way we approach our work.',
+    'We are committed to delivering reliable, efficient and sustainable energy solutions that empower businesses and drive economic growth.',
+    'Our expertise in petroleum supply, energy logistics, power solutions and engineering services enables us to meet the evolving needs of our clients while ensuring operational efficiency and business continuity.',
+    'We are driven by innovation, integrity and a commitment to service excellence. Safety, environmental responsibility and customer satisfaction remain at the core of everything we do.',
+    'Our vision is to be a trusted energy partner, creating lasting value for our clients, stakeholders and the communities in which we operate.',
   ],
-  approved: false,
 };

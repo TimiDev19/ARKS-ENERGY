@@ -825,3 +825,20 @@ main:has(> .hero){padding-top:0}
  .fuel-visual{min-height:210px}
 }
 @media(prefers-reduced-motion:reduce){.fuel-tabs button{transition:none}}
+
+/* Leadership message artwork */
+.prestige-grid{align-items:center}
+.leadership-art{
+ position:relative;isolation:isolate;overflow:hidden;display:flex;align-items:center;justify-content:center;
+ min-height:clamp(320px,35vw,510px);border:1px solid #cbb77e80;border-radius:4px;
+ background:radial-gradient(ellipse at 30% 15%,#517761,#254b3a 50%,#142e25);
+ box-shadow:0 20px 55px #06161050,inset 0 0 0 8px #102923,inset 0 0 0 9px #cbb77e60;
+}
+.leadership-art-lines{position:absolute;inset:0;z-index:-1;opacity:.38;
+ background:repeating-radial-gradient(ellipse at 55% 42%,transparent 0 15px,#cbb77e70 16px,transparent 17px 26px);
+ mask-image:linear-gradient(160deg,#000,transparent 85%);
+}
+.leadership-art-mark{font-family:Georgia,serif;font-size:clamp(150px,20vw,300px);line-height:.65;color:#d7c58f;text-shadow:0 8px 30px #10292380;transform:translateY(16%)}
+.leadership-art-caption{position:absolute;left:24px;right:24px;bottom:22px;display:flex;justify-content:space-between;gap:10px;color:#e0ce9c;font-size:9px;font-weight:600;letter-spacing:.14em}
+.prestige-text{margin-top:22px}
+@media(max-width:700px){.leadership-art{min-height:230px}.prestige-grid{gap:28px}.leadership-art-caption{left:18px;right:18px;bottom:17px;font-size:8px}}
